@@ -6,6 +6,10 @@
 
 纯静态 · 零依赖 · 一个 JSON 驱动全站
 
+### [🔗 在线预览 · knowledge.vvhan.com](https://knowledge.vvhan.com)
+
+[![知识库导航](https://img.shields.io/badge/在线预览-点击浏览-6366f1?style=for-the-badge&logo=cloudflare&logoColor=white)](https://knowledge.vvhan.com)
+
 </div>
 
 ---
