@@ -1,0 +1,3167 @@
+{
+  "meta": {
+    "公务员考试": {
+      "icon": "palace",
+      "grad": "from-amber-400 to-purple-500"
+    },
+    "银行从业资格": {
+      "icon": "bank",
+      "grad": "from-amber-400 to-purple-500"
+    },
+    "中级经济师": {
+      "icon": "finance",
+      "grad": "from-amber-400 to-purple-500"
+    },
+    "工程造价师": {
+      "icon": "hammer-and-anvil",
+      "grad": "from-amber-400 to-purple-500"
+    },
+    "监理工程师": {
+      "icon": "worker",
+      "grad": "from-amber-400 to-purple-500"
+    },
+    "教资面试": {
+      "icon": "hands",
+      "grad": "from-amber-400 to-purple-500"
+    },
+    "小白职场沟通训练课": {
+      "icon": "communication",
+      "grad": "from-emerald-400 to-teal-500"
+    },
+    "互联网大厂工作法": {
+      "icon": "communication",
+      "grad": "from-emerald-400 to-teal-500"
+    },
+    "程序员职场情商课": {
+      "icon": "programmer",
+      "grad": "from-emerald-400 to-teal-500"
+    },
+    "职场人性沟通术": {
+      "icon": "communication",
+      "grad": "from-emerald-400 to-teal-500"
+    },
+    "高情商沟通技巧课": {
+      "icon": "communication",
+      "grad": "from-emerald-400 to-teal-500"
+    },
+    "中国职场潜规则36讲": {
+      "icon": "communication",
+      "grad": "from-emerald-400 to-teal-500"
+    },
+    "职场极简管理课": {
+      "icon": "communication",
+      "grad": "from-emerald-400 to-teal-500"
+    },
+    "精准表达30讲": {
+      "icon": "people-speak2",
+      "grad": "from-emerald-400 to-teal-500"
+    },
+    "29堂即兴表达课": {
+      "icon": "people-speak2",
+      "grad": "from-emerald-400 to-teal-500"
+    },
+    "个人情商提升课": {
+      "icon": "people-speak2",
+      "grad": "from-emerald-400 to-teal-500"
+    },
+    "公众表达课": {
+      "icon": "people-speak2",
+      "grad": "from-emerald-400 to-teal-500"
+    },
+    "35天超级说服力": {
+      "icon": "people-speak2",
+      "grad": "from-emerald-400 to-teal-500"
+    },
+    "职场酒局饭桌技巧": {
+      "icon": "liqueur",
+      "grad": "from-emerald-400 to-teal-500"
+    },
+    "餐桌社交全攻略": {
+      "icon": "liqueur",
+      "grad": "from-emerald-400 to-teal-500"
+    },
+    "酒桌交际秘籍": {
+      "icon": "liqueur",
+      "grad": "from-emerald-400 to-teal-500"
+    },
+    "体制单位阳谋": {
+      "icon": "palace2",
+      "grad": "from-emerald-400 to-teal-500"
+    },
+    "体制内生存教科书": {
+      "icon": "palace2",
+      "grad": "from-emerald-400 to-teal-500"
+    },
+    "体制内生存与晋升之道": {
+      "icon": "palace2",
+      "grad": "from-emerald-400 to-teal-500"
+    },
+    "怎样对付难相处的人": {
+      "icon": "palace2",
+      "grad": "from-emerald-400 to-teal-500"
+    },
+    "Photoshop教程": {
+      "icon": "adobe-photoshop",
+      "grad": "from-orange-400 to-amber-500"
+    },
+    "剪映高级课程": {
+      "icon": "mediaeditor",
+      "grad": "from-orange-400 to-amber-500"
+    },
+    "AI+短视频剪辑教程": {
+      "icon": "playback-progress",
+      "grad": "from-orange-400 to-amber-500"
+    },
+    "剪辑特效就业实操": {
+      "icon": "playback-progress",
+      "grad": "from-orange-400 to-amber-500"
+    },
+    "短视频切片剪辑": {
+      "icon": "playback-progress",
+      "grad": "from-orange-400 to-amber-500"
+    },
+    "企业宣传片拍摄课程": {
+      "icon": "playback-progress",
+      "grad": "from-orange-400 to-amber-500"
+    },
+    "音效剪辑思维课": {
+      "icon": "sound-wave",
+      "grad": "from-orange-400 to-amber-500"
+    },
+    "UI设计师入门指南": {
+      "icon": "graphic-design",
+      "grad": "from-orange-400 to-amber-500"
+    },
+    "UI设计入门到进阶": {
+      "icon": "graphic-design",
+      "grad": "from-orange-400 to-amber-500"
+    },
+    "3DMAX室内设计教学": {
+      "icon": "format-brush",
+      "grad": "from-orange-400 to-amber-500"
+    },
+    "室内空间设计实战": {
+      "icon": "format-brush",
+      "grad": "from-orange-400 to-amber-500"
+    },
+    "CAD入门到精通": {
+      "icon": "graphic-design",
+      "grad": "from-orange-400 to-amber-500"
+    },
+    "Blender快速入门": {
+      "icon": "blender",
+      "grad": "from-orange-400 to-amber-500"
+    },
+    "Zbrush造型教程": {
+      "icon": "graphic-design",
+      "grad": "from-orange-400 to-amber-500"
+    },
+    "外贸课程大合集": {
+      "icon": "earth",
+      "grad": "from-rose-400 to-pink-500"
+    },
+    "外贸营销实操": {
+      "icon": "earth",
+      "grad": "from-rose-400 to-pink-500"
+    },
+    "外贸出口退税实操": {
+      "icon": "income-one",
+      "grad": "from-rose-400 to-pink-500"
+    },
+    "AI+外贸应用实战": {
+      "icon": "brain",
+      "grad": "from-rose-400 to-pink-500"
+    },
+    "外贸客户精准开发": {
+      "icon": "people-plus-one",
+      "grad": "from-rose-400 to-pink-500"
+    },
+    "开发客户商务谈单实战": {
+      "icon": "people-plus-one",
+      "grad": "from-rose-400 to-pink-500"
+    },
+    "独立站EDM邮件营销": {
+      "icon": "email-push",
+      "grad": "from-rose-400 to-pink-500"
+    },
+    "Snovio初阶课程": {
+      "icon": "people-plus-one",
+      "grad": "from-rose-400 to-pink-500"
+    },
+    "亚马逊广告高阶课": {
+      "icon": "ad",
+      "grad": "from-rose-400 to-pink-500"
+    },
+    "谷歌广告投放课": {
+      "icon": "ad",
+      "grad": "from-rose-400 to-pink-500"
+    },
+    "阿里国际站运营课": {
+      "icon": "alibaba",
+      "grad": "from-rose-400 to-pink-500"
+    },
+    "速卖通运营全流程": {
+      "icon": "aliexpress",
+      "grad": "from-rose-400 to-pink-500"
+    },
+    "亚马逊运营教学": {
+      "icon": "amazon",
+      "grad": "from-rose-400 to-pink-500"
+    },
+    "Ozon跨境电商运营": {
+      "icon": "ozon",
+      "grad": "from-rose-400 to-pink-500"
+    },
+    "WordPress独立站运营": {
+      "icon": "wordpress",
+      "grad": "from-rose-400 to-pink-500"
+    },
+    "互联网运营新手课": {
+      "icon": "operation",
+      "grad": "from-cyan-400 to-blue-500"
+    },
+    "裂变营销设计教学": {
+      "icon": "blockchain",
+      "grad": "from-cyan-400 to-blue-500"
+    },
+    "实体商家精准获客": {
+      "icon": "shop",
+      "grad": "from-cyan-400 to-blue-500"
+    },
+    "品牌独立站推广": {
+      "icon": "web-page",
+      "grad": "from-cyan-400 to-blue-500"
+    },
+    "微信群私域运营": {
+      "icon": "wechat",
+      "grad": "from-cyan-400 to-blue-500"
+    },
+    "团购直播话术教程": {
+      "icon": "facetime",
+      "grad": "from-cyan-400 to-blue-500"
+    },
+    "AI文案写作": {
+      "icon": "repair",
+      "grad": "from-cyan-400 to-blue-500"
+    },
+    "小红书电商运营": {
+      "icon": "xiaohongshu",
+      "grad": "from-cyan-400 to-blue-500"
+    },
+    "小红书私域获客": {
+      "icon": "xiaohongshu",
+      "grad": "from-cyan-400 to-blue-500"
+    },
+    "小红书引流矩阵": {
+      "icon": "xiaohongshu",
+      "grad": "from-cyan-400 to-blue-500"
+    },
+    "小马宋营销实践课": {
+      "icon": "personal-collection",
+      "grad": "from-cyan-400 to-blue-500"
+    },
+    "抖音电商客服培训": {
+      "icon": "tiktok",
+      "grad": "from-cyan-400 to-blue-500"
+    },
+    "商业分析全攻略": {
+      "icon": "market-analysis",
+      "grad": "from-cyan-400 to-blue-500"
+    },
+    "Excel入门到进阶": {
+      "icon": "excel",
+      "grad": "from-orange-400 to-amber-500"
+    },
+    "PowerPoint基础教学": {
+      "icon": "powerpoint",
+      "grad": "from-orange-400 to-amber-500"
+    },
+    "AI+PPT实战攻略": {
+      "icon": "powerpoint",
+      "grad": "from-orange-400 to-amber-500"
+    },
+    "Word基础教学": {
+      "icon": "word",
+      "grad": "from-orange-400 to-amber-500"
+    },
+    "总结汇报型PPT专项课": {
+      "icon": "ppt",
+      "grad": "from-orange-400 to-amber-500"
+    },
+    "思维导图掌握与学习": {
+      "icon": "mindmap-map",
+      "grad": "from-orange-400 to-amber-500"
+    },
+    "Notion上手到精通": {
+      "icon": "notion",
+      "grad": "from-orange-400 to-amber-500"
+    },
+    "200套专业财务表格": {
+      "icon": "file-excel",
+      "grad": "from-orange-400 to-amber-500"
+    },
+    "2100个Excel表格模板": {
+      "icon": "file-excel",
+      "grad": "from-orange-400 to-amber-500"
+    },
+    "Excel函数宝典": {
+      "icon": "file-excel",
+      "grad": "from-orange-400 to-amber-500"
+    },
+    "2900+企业日常管理表": {
+      "icon": "file-excel",
+      "grad": "from-orange-400 to-amber-500"
+    },
+    "双十一活动运营表格": {
+      "icon": "commodity",
+      "grad": "from-orange-400 to-amber-500"
+    },
+    "电商会计对账模板": {
+      "icon": "commodity",
+      "grad": "from-orange-400 to-amber-500"
+    },
+    "个人效率提升模版": {
+      "icon": "plan",
+      "grad": "from-orange-400 to-amber-500"
+    },
+    "300+套分类电子手账笔记": {
+      "icon": "notebook-one2",
+      "grad": "from-orange-400 to-amber-500"
+    },
+    "20000+PPT付费模板": {
+      "icon": "slide-two",
+      "grad": "from-rose-400 to-pink-500"
+    },
+    "PPT模板500套": {
+      "icon": "slide-two",
+      "grad": "from-rose-400 to-pink-500"
+    },
+    "48套情人节PPT": {
+      "icon": "slide-two",
+      "grad": "from-rose-400 to-pink-500"
+    },
+    "剪辑素材资源": {
+      "icon": "edit-movie",
+      "grad": "from-rose-400 to-pink-500"
+    },
+    "60款国潮古风背景": {
+      "icon": "chinese-pavilion2",
+      "grad": "from-rose-400 to-pink-500"
+    },
+    "妇女节宣传海报PSD": {
+      "icon": "adobe-photoshop2",
+      "grad": "from-rose-400 to-pink-500"
+    },
+    "各类国企通用公文模板": {
+      "icon": "agreement",
+      "grad": "from-indigo-400 to-purple-500"
+    },
+    "各类合同合集": {
+      "icon": "editor",
+      "grad": "from-indigo-400 to-purple-500"
+    },
+    "岗位面试题库合集": {
+      "icon": "appointment",
+      "grad": "from-indigo-400 to-purple-500"
+    },
+    "HR必备表格工具包": {
+      "icon": "toolkit",
+      "grad": "from-indigo-400 to-purple-500"
+    },
+    "最全年终工作神器": {
+      "icon": "online-meeting",
+      "grad": "from-indigo-400 to-purple-500"
+    },
+    "创意年会策划全套方案": {
+      "icon": "family",
+      "grad": "from-indigo-400 to-purple-500"
+    },
+    "500套婚礼策划资料": {
+      "icon": "diamond",
+      "grad": "from-indigo-400 to-purple-500"
+    },
+    "证件照素材合集": {
+      "icon": "user-positioning",
+      "grad": "from-indigo-400 to-purple-500"
+    },
+    "140款精美荣誉证书": {
+      "icon": "certificate",
+      "grad": "from-indigo-400 to-purple-500"
+    },
+    "大厂员工手册": {
+      "icon": "doc-detail",
+      "grad": "from-violet-400 to-fuchsia-500"
+    },
+    "各行各业运营知识地图": {
+      "icon": "map-distance",
+      "grad": "from-violet-400 to-fuchsia-500"
+    },
+    "思维导图模板合集": {
+      "icon": "mind-mapping",
+      "grad": "from-violet-400 to-fuchsia-500"
+    },
+    "远程工作手册": {
+      "icon": "doc-detail",
+      "grad": "from-violet-400 to-fuchsia-500"
+    },
+    "小红书运营总监工作模型": {
+      "icon": "bookshelf2",
+      "grad": "from-violet-400 to-fuchsia-500"
+    },
+    "老乡鸡菜品溯源报告": {
+      "icon": "doc-detail",
+      "grad": "from-violet-400 to-fuchsia-500"
+    },
+    "游戏传播方案参考": {
+      "icon": "game-console",
+      "grad": "from-violet-400 to-fuchsia-500"
+    },
+    "重点行业报告合集": {
+      "icon": "book-one",
+      "grad": "from-violet-400 to-fuchsia-500"
+    },
+    "COZE扣子工作流": {
+      "icon": "connection-arrow",
+      "grad": "from-cyan-400 to-blue-500"
+    },
+    "AI证照生成器": {
+      "icon": "user-positioning2",
+      "grad": "from-cyan-400 to-blue-500"
+    },
+    "EasySpider": {
+      "icon": "spider",
+      "grad": "from-cyan-400 to-blue-500"
+    },
+    "XHS-Spider": {
+      "icon": "spider",
+      "grad": "from-cyan-400 to-blue-500"
+    },
+    "飞搜侠": {
+      "icon": "lark",
+      "grad": "from-cyan-400 to-blue-500"
+    },
+    "MapLead Scraper": {
+      "icon": "googlemaps",
+      "grad": "from-cyan-400 to-blue-500"
+    },
+    "GeekGeekRun": {
+      "icon": "user-positioning2",
+      "grad": "from-cyan-400 to-blue-500"
+    },
+    "Umi-OCR": {
+      "icon": "scanning",
+      "grad": "from-cyan-400 to-blue-500"
+    },
+    "微信对话生成器": {
+      "icon": "wechat2",
+      "grad": "from-cyan-400 to-blue-500"
+    },
+    "AI抠图工具": {
+      "icon": "screenshot-one",
+      "grad": "from-cyan-400 to-blue-500"
+    },
+    "手写模拟器": {
+      "icon": "writing-fluently",
+      "grad": "from-cyan-400 to-blue-500"
+    },
+    "AI数字人制作": {
+      "icon": "robot-one2",
+      "grad": "from-orange-400 to-amber-500"
+    },
+    "AI电影制作教学": {
+      "icon": "movie",
+      "grad": "from-orange-400 to-amber-500"
+    },
+    "AI影视解说": {
+      "icon": "theater",
+      "grad": "from-orange-400 to-amber-500"
+    },
+    "AI复活照片": {
+      "icon": "picture-one",
+      "grad": "from-orange-400 to-amber-500"
+    },
+    "AI虚拟模特电商图": {
+      "icon": "picture-one",
+      "grad": "from-orange-400 to-amber-500"
+    },
+    "AI绘画课程": {
+      "icon": "platte",
+      "grad": "from-orange-400 to-amber-500"
+    },
+    "零基础AI编程": {
+      "icon": "instruction",
+      "grad": "from-orange-400 to-amber-500"
+    },
+    "ASMR切水果视频": {
+      "icon": "apple-one",
+      "grad": "from-orange-400 to-amber-500"
+    },
+    "AI小红书图文带货": {
+      "icon": "weixin-market",
+      "grad": "from-orange-400 to-amber-500"
+    },
+    "AI图文带货实战": {
+      "icon": "weixin-market",
+      "grad": "from-orange-400 to-amber-500"
+    },
+    "AI写作全攻略": {
+      "icon": "add-text-two",
+      "grad": "from-orange-400 to-amber-500"
+    },
+    "AI写作全链路": {
+      "icon": "add-text-two",
+      "grad": "from-orange-400 to-amber-500"
+    },
+    "Coze工作流教学": {
+      "icon": "connection-arrow2",
+      "grad": "from-orange-400 to-amber-500"
+    },
+    "ComfyUI系统课": {
+      "icon": "connection-arrow2",
+      "grad": "from-orange-400 to-amber-500"
+    },
+    "AI全域变现实战": {
+      "icon": "consume",
+      "grad": "from-orange-400 to-amber-500"
+    },
+    "AI自媒体变现实操": {
+      "icon": "consume",
+      "grad": "from-orange-400 to-amber-500"
+    },
+    "高质量AI指令合集": {
+      "icon": "terminal",
+      "grad": "from-orange-400 to-amber-500"
+    },
+    "Deepseek入门到精通": {
+      "icon": "deepseek",
+      "grad": "from-orange-400 to-amber-500"
+    },
+    "早餐摆摊开店创业教程": {
+      "icon": "bowl",
+      "grad": "from-indigo-400 to-purple-500"
+    },
+    "烧烤店经营全套资料大合集": {
+      "icon": "barbecue",
+      "grad": "from-indigo-400 to-purple-500"
+    },
+    "原味牛杂摆摊开店攻略": {
+      "icon": "barbecue",
+      "grad": "from-indigo-400 to-purple-500"
+    },
+    "餐饮连锁店选址攻略": {
+      "icon": "hot-pot",
+      "grad": "from-indigo-400 to-purple-500"
+    },
+    "外卖认知颠覆课": {
+      "icon": "hamburger",
+      "grad": "from-indigo-400 to-purple-500"
+    },
+    "小餐饮小吃行业创业培训": {
+      "icon": "hamburger",
+      "grad": "from-indigo-400 to-purple-500"
+    },
+    "抖音同城引流进阶": {
+      "icon": "tiktok3",
+      "grad": "from-indigo-400 to-purple-500"
+    },
+    "门店合伙经营模式教学": {
+      "icon": "booth",
+      "grad": "from-indigo-400 to-purple-500"
+    },
+    "从零开始做外贸教程": {
+      "icon": "cruise",
+      "grad": "from-violet-400 to-fuchsia-500"
+    },
+    "超详细小白跨境外贸教程": {
+      "icon": "cruise",
+      "grad": "from-violet-400 to-fuchsia-500"
+    },
+    "一人出海实战课": {
+      "icon": "cruise",
+      "grad": "from-violet-400 to-fuchsia-500"
+    },
+    "从零开始做手机配件外贸": {
+      "icon": "iphone",
+      "grad": "from-violet-400 to-fuchsia-500"
+    },
+    "电商运营小白课": {
+      "icon": "shopping-bag2",
+      "grad": "from-violet-400 to-fuchsia-500"
+    },
+    "Shopee基础运营实操": {
+      "icon": "shopee",
+      "grad": "from-violet-400 to-fuchsia-500"
+    },
+    "TikTok跨境电商运营": {
+      "icon": "tiktok2",
+      "grad": "from-violet-400 to-fuchsia-500"
+    },
+    "TikTok跨境电商实战": {
+      "icon": "tiktok2",
+      "grad": "from-violet-400 to-fuchsia-500"
+    },
+    "小红书虚拟电商课": {
+      "icon": "shopping-bag2",
+      "grad": "from-violet-400 to-fuchsia-500"
+    },
+    "小红书电商笔记带货课": {
+      "icon": "shopping-bag2",
+      "grad": "from-violet-400 to-fuchsia-500"
+    },
+    "淘宝开店0基础全套课程": {
+      "icon": "taobao2",
+      "grad": "from-violet-400 to-fuchsia-500"
+    },
+    "虚拟资源变现实战": {
+      "icon": "file-zip",
+      "grad": "from-violet-400 to-fuchsia-500"
+    },
+    "读书类社媒号运营": {
+      "icon": "book-open2",
+      "grad": "from-cyan-400 to-blue-500"
+    },
+    "玄学赛道社媒运营": {
+      "icon": "chinese-pavilion3",
+      "grad": "from-cyan-400 to-blue-500"
+    },
+    "国学赛道社媒变现": {
+      "icon": "chinese-pavilion3",
+      "grad": "from-cyan-400 to-blue-500"
+    },
+    "教育招生短视频实战": {
+      "icon": "preschool",
+      "grad": "from-cyan-400 to-blue-500"
+    },
+    "萌宠类短视频运营": {
+      "icon": "dog",
+      "grad": "from-cyan-400 to-blue-500"
+    },
+    "情Q用品电商带货": {
+      "icon": "swimsuit",
+      "grad": "from-cyan-400 to-blue-500"
+    },
+    "摄影师IP运营": {
+      "icon": "camera",
+      "grad": "from-cyan-400 to-blue-500"
+    },
+    "小红书手工饰品带货": {
+      "icon": "diamond-necklace",
+      "grad": "from-cyan-400 to-blue-500"
+    },
+    "网络课程制作与分销": {
+      "icon": "hands2",
+      "grad": "from-cyan-400 to-blue-500"
+    },
+    "支付宝短视频变现": {
+      "icon": "video2",
+      "grad": "from-cyan-400 to-blue-500"
+    },
+    "网文小说通关课": {
+      "icon": "fanqiexiaoshuo",
+      "grad": "from-cyan-400 to-blue-500"
+    },
+    "零基础写作变现": {
+      "icon": "write",
+      "grad": "from-cyan-400 to-blue-500"
+    },
+    "知识付费创业教程": {
+      "icon": "book-open2",
+      "grad": "from-cyan-400 to-blue-500"
+    },
+    "小红书商单谈判技巧": {
+      "icon": "people-speak3",
+      "grad": "from-cyan-400 to-blue-500"
+    },
+    "觉醒之旅文案模型": {
+      "icon": "paragraph-alphabet",
+      "grad": "from-cyan-400 to-blue-500"
+    },
+    "全国进货渠道大全": {
+      "icon": "commodity2",
+      "grad": "from-emerald-400 to-teal-500"
+    },
+    "人生亏钱指南": {
+      "icon": "compass-one",
+      "grad": "from-emerald-400 to-teal-500"
+    },
+    "生财有术知识星球整理": {
+      "icon": "book-open",
+      "grad": "from-emerald-400 to-teal-500"
+    },
+    "小学全科笔记": {
+      "icon": "file-cabinet",
+      "grad": "from-emerald-400 to-teal-500"
+    },
+    "小学绘本课堂全套": {
+      "icon": "bookshelf",
+      "grad": "from-emerald-400 to-teal-500"
+    },
+    "全年级古诗动画": {
+      "icon": "chinese-pavilion",
+      "grad": "from-emerald-400 to-teal-500"
+    },
+    "小学家长AI必修": {
+      "icon": "robot-one",
+      "grad": "from-emerald-400 to-teal-500"
+    },
+    "自然拼读音标课": {
+      "icon": "english",
+      "grad": "from-emerald-400 to-teal-500"
+    },
+    "少儿编程课": {
+      "icon": "code",
+      "grad": "from-emerald-400 to-teal-500"
+    },
+    "少儿围棋课": {
+      "icon": "checkerboard",
+      "grad": "from-emerald-400 to-teal-500"
+    },
+    "学前教辅资料": {
+      "icon": "baby-one",
+      "grad": "from-orange-400 to-amber-500"
+    },
+    "洪恩幼教资源": {
+      "icon": "baby-app",
+      "grad": "from-orange-400 to-amber-500"
+    },
+    "儿童绘本集合": {
+      "icon": "parenting-book",
+      "grad": "from-orange-400 to-amber-500"
+    },
+    "英语启蒙影视": {
+      "icon": "video-one",
+      "grad": "from-orange-400 to-amber-500"
+    },
+    "儿童科普动画": {
+      "icon": "people-safe-one",
+      "grad": "from-orange-400 to-amber-500"
+    },
+    "英文西游记动画": {
+      "icon": "monkey",
+      "grad": "from-orange-400 to-amber-500"
+    },
+    "旅拍Vlog拍摄教学": {
+      "icon": "selfie",
+      "grad": "from-orange-400 to-amber-500"
+    },
+    "风光摄影教学": {
+      "icon": "camera2",
+      "grad": "from-orange-400 to-amber-500"
+    },
+    "美女摆姿拍照教程": {
+      "icon": "camera2",
+      "grad": "from-orange-400 to-amber-500"
+    },
+    "人像精修调色摄影": {
+      "icon": "camera2",
+      "grad": "from-orange-400 to-amber-500"
+    },
+    "美食视频手机拍摄": {
+      "icon": "cooking",
+      "grad": "from-orange-400 to-amber-500"
+    },
+    "汽车摄影教学": {
+      "icon": "car",
+      "grad": "from-orange-400 to-amber-500"
+    },
+    "手机摄影技术流": {
+      "icon": "phone",
+      "grad": "from-orange-400 to-amber-500"
+    },
+    "影视飓风手机摄影课": {
+      "icon": "phone",
+      "grad": "from-orange-400 to-amber-500"
+    },
+    "丝滑运镜拍摄技巧": {
+      "icon": "monitor",
+      "grad": "from-orange-400 to-amber-500"
+    },
+    "Snapseed手机修图教学": {
+      "icon": "collect-picture",
+      "grad": "from-orange-400 to-amber-500"
+    },
+    "自由摄影师实用课": {
+      "icon": "camera2",
+      "grad": "from-orange-400 to-amber-500"
+    },
+    "剪映入门教学": {
+      "icon": "mediaeditor2",
+      "grad": "from-orange-400 to-amber-500"
+    },
+    "短视频拍摄技巧": {
+      "icon": "monitor",
+      "grad": "from-orange-400 to-amber-500"
+    },
+    "网球教程合集": {
+      "icon": "tennis",
+      "grad": "from-rose-400 to-pink-500"
+    },
+    "羽毛球教程": {
+      "icon": "badminton",
+      "grad": "from-rose-400 to-pink-500"
+    },
+    "跑步教程合集": {
+      "icon": "running",
+      "grad": "from-rose-400 to-pink-500"
+    },
+    "乒乓球教学课": {
+      "icon": "table-tennis",
+      "grad": "from-rose-400 to-pink-500"
+    },
+    "台球教学课程": {
+      "icon": "billiards",
+      "grad": "from-rose-400 to-pink-500"
+    },
+    "篮球教学合集": {
+      "icon": "basketball",
+      "grad": "from-rose-400 to-pink-500"
+    },
+    "足球教学合集": {
+      "icon": "football",
+      "grad": "from-rose-400 to-pink-500"
+    },
+    "游泳教学视频": {
+      "icon": "swimming",
+      "grad": "from-rose-400 to-pink-500"
+    },
+    "网红韩舞教程合集": {
+      "icon": "popdancing",
+      "grad": "from-rose-400 to-pink-500"
+    },
+    "古典舞教程": {
+      "icon": "classicaldancing",
+      "grad": "from-rose-400 to-pink-500"
+    },
+    "爵士舞教程": {
+      "icon": "jazzdancing",
+      "grad": "from-rose-400 to-pink-500"
+    },
+    "武术教学合集": {
+      "icon": "kungfu",
+      "grad": "from-rose-400 to-pink-500"
+    },
+    "KEEP健身教程": {
+      "icon": "workout",
+      "grad": "from-rose-400 to-pink-500"
+    },
+    "圆肩驼背改善课": {
+      "icon": "thin",
+      "grad": "from-rose-400 to-pink-500"
+    },
+    "健身VIP课程": {
+      "icon": "workout",
+      "grad": "from-rose-400 to-pink-500"
+    },
+    "极简围棋入门课": {
+      "icon": "gochess",
+      "grad": "from-rose-400 to-pink-500"
+    },
+    "轮滑基础教学": {
+      "icon": "rollerskates",
+      "grad": "from-rose-400 to-pink-500"
+    },
+    "八段锦教学": {
+      "icon": "kungfu",
+      "grad": "from-rose-400 to-pink-500"
+    },
+    "专业咖啡师课程": {
+      "icon": "coffee",
+      "grad": "from-indigo-400 to-purple-500"
+    },
+    "茶艺课程": {
+      "icon": "tea",
+      "grad": "from-indigo-400 to-purple-500"
+    },
+    "花束花艺教程": {
+      "icon": "flower",
+      "grad": "from-indigo-400 to-purple-500"
+    },
+    "养猫训猫教程": {
+      "icon": "cat",
+      "grad": "from-indigo-400 to-purple-500"
+    },
+    "养狗训狗教程": {
+      "icon": "dog2",
+      "grad": "from-indigo-400 to-purple-500"
+    },
+    "小吃制作教学": {
+      "icon": "bowl",
+      "grad": "from-indigo-400 to-purple-500"
+    },
+    "居家炒菜教程": {
+      "icon": "bowl",
+      "grad": "from-indigo-400 to-purple-500"
+    },
+    "超实用家居收纳课": {
+      "icon": "box",
+      "grad": "from-indigo-400 to-purple-500"
+    },
+    "情感约会教学合集": {
+      "icon": "liqueur2",
+      "grad": "from-indigo-400 to-purple-500"
+    },
+    "中国手语教程": {
+      "icon": "hand",
+      "grad": "from-indigo-400 to-purple-500"
+    },
+    "装修避坑指南": {
+      "icon": "brush",
+      "grad": "from-indigo-400 to-purple-500"
+    },
+    "古妆汉服美妆": {
+      "icon": "chinese-woman",
+      "grad": "from-violet-400 to-fuchsia-500"
+    },
+    "美甲详细教学": {
+      "icon": "fingernail",
+      "grad": "from-violet-400 to-fuchsia-500"
+    },
+    "编发盘发教程": {
+      "icon": "hair-brush",
+      "grad": "from-violet-400 to-fuchsia-500"
+    },
+    "Cosplay妆造教学": {
+      "icon": "dress",
+      "grad": "from-violet-400 to-fuchsia-500"
+    },
+    "全套化妆教程": {
+      "icon": "paint",
+      "grad": "from-violet-400 to-fuchsia-500"
+    },
+    "变美化妆大合集": {
+      "icon": "paint",
+      "grad": "from-violet-400 to-fuchsia-500"
+    },
+    "毛戈平美妆课程": {
+      "icon": "paint",
+      "grad": "from-violet-400 to-fuchsia-500"
+    },
+    "韩国化妆教程": {
+      "icon": "paint",
+      "grad": "from-violet-400 to-fuchsia-500"
+    },
+    "日常化妆教程": {
+      "icon": "paint",
+      "grad": "from-violet-400 to-fuchsia-500"
+    },
+    "女性必备护肤课": {
+      "icon": "conditioner",
+      "grad": "from-violet-400 to-fuchsia-500"
+    },
+    "女性各场合穿搭": {
+      "icon": "full-dress",
+      "grad": "from-violet-400 to-fuchsia-500"
+    },
+    "男士穿搭形象课": {
+      "icon": "clothes-suit",
+      "grad": "from-violet-400 to-fuchsia-500"
+    },
+    "男生化妆入门": {
+      "icon": "paint",
+      "grad": "from-violet-400 to-fuchsia-500"
+    },
+    "八字命理玄学教程": {
+      "icon": "bagua",
+      "grad": "from-cyan-400 to-blue-500"
+    },
+    "心理学课程": {
+      "icon": "brain2",
+      "grad": "from-cyan-400 to-blue-500"
+    },
+    "大师算命教程": {
+      "icon": "bagua",
+      "grad": "from-cyan-400 to-blue-500"
+    },
+    "米卡·实占塔罗初阶课": {
+      "icon": "tarot",
+      "grad": "from-cyan-400 to-blue-500"
+    },
+    "塔罗牌系统学习课": {
+      "icon": "tarot",
+      "grad": "from-cyan-400 to-blue-500"
+    },
+    "易经完全通": {
+      "icon": "taiji3",
+      "grad": "from-cyan-400 to-blue-500"
+    },
+    "零基础学习八字": {
+      "icon": "bagua",
+      "grad": "from-cyan-400 to-blue-500"
+    },
+    "星座分析教学": {
+      "icon": "libra",
+      "grad": "from-cyan-400 to-blue-500"
+    },
+    "34行业电子书大全": {
+      "icon": "book3",
+      "grad": "from-orange-400 to-amber-500"
+    },
+    "300本商业经典书籍": {
+      "icon": "book3",
+      "grad": "from-orange-400 to-amber-500"
+    },
+    "IGCSE经济学教材": {
+      "icon": "book3",
+      "grad": "from-orange-400 to-amber-500"
+    },
+    "经济学书籍合集": {
+      "icon": "book3",
+      "grad": "from-orange-400 to-amber-500"
+    },
+    "历年巴菲特股东大会": {
+      "icon": "book3",
+      "grad": "from-orange-400 to-amber-500"
+    },
+    "易中天全套资料": {
+      "icon": "book3",
+      "grad": "from-orange-400 to-amber-500"
+    },
+    "500本心理学著作": {
+      "icon": "geography",
+      "grad": "from-indigo-400 to-purple-500"
+    },
+    "GeekTime出品合集": {
+      "icon": "geography",
+      "grad": "from-indigo-400 to-purple-500"
+    },
+    "黑客技术学习书籍大合集": {
+      "icon": "geography",
+      "grad": "from-indigo-400 to-purple-500"
+    },
+    "编程类电子书英文原版": {
+      "icon": "geography",
+      "grad": "from-indigo-400 to-purple-500"
+    },
+    "Paul Graham作品集": {
+      "icon": "geography",
+      "grad": "from-indigo-400 to-purple-500"
+    },
+    "不列颠图解科学丛书": {
+      "icon": "geography",
+      "grad": "from-indigo-400 to-purple-500"
+    },
+    "美国国家地理百年书本集": {
+      "icon": "geography",
+      "grad": "from-indigo-400 to-purple-500"
+    },
+    "儿童睡前科普故事合集": {
+      "icon": "geography",
+      "grad": "from-indigo-400 to-purple-500"
+    },
+    "《史前巨兽大揭秘》": {
+      "icon": "geography",
+      "grad": "from-indigo-400 to-purple-500"
+    },
+    "100本恐怖惊悚书": {
+      "icon": "readbook",
+      "grad": "from-violet-400 to-fuchsia-500"
+    },
+    "1000本人物传记": {
+      "icon": "readbook",
+      "grad": "from-violet-400 to-fuchsia-500"
+    },
+    "推理悬疑书单大合集": {
+      "icon": "readbook",
+      "grad": "from-violet-400 to-fuchsia-500"
+    },
+    "沙丘序曲三部曲": {
+      "icon": "readbook",
+      "grad": "from-violet-400 to-fuchsia-500"
+    },
+    "全国各地地方志县志": {
+      "icon": "script",
+      "grad": "from-cyan-400 to-blue-500"
+    },
+    "日本掠夺自中国的古籍": {
+      "icon": "script",
+      "grad": "from-cyan-400 to-blue-500"
+    },
+    "道家资料合集": {
+      "icon": "script",
+      "grad": "from-cyan-400 to-blue-500"
+    },
+    "道家古籍70本": {
+      "icon": "script",
+      "grad": "from-cyan-400 to-blue-500"
+    },
+    "绝版玄学古籍": {
+      "icon": "script",
+      "grad": "from-cyan-400 to-blue-500"
+    },
+    "上千本医学类书籍": {
+      "icon": "script",
+      "grad": "from-cyan-400 to-blue-500"
+    },
+    "永乐大典台北藏本": {
+      "icon": "script",
+      "grad": "from-cyan-400 to-blue-500"
+    },
+    "中华健身养生合集": {
+      "icon": "script",
+      "grad": "from-cyan-400 to-blue-500"
+    },
+    "紫微斗数合集": {
+      "icon": "script",
+      "grad": "from-cyan-400 to-blue-500"
+    },
+    "《金瓶梅》各版本大合集": {
+      "icon": "script",
+      "grad": "from-cyan-400 to-blue-500"
+    },
+    "《清朝条约全集》": {
+      "icon": "script",
+      "grad": "from-cyan-400 to-blue-500"
+    },
+    "《圆明园四十景图咏》": {
+      "icon": "script",
+      "grad": "from-cyan-400 to-blue-500"
+    },
+    "图解经典系列合集": {
+      "icon": "script",
+      "grad": "from-cyan-400 to-blue-500"
+    },
+    "古代国画名画合集": {
+      "icon": "script",
+      "grad": "from-cyan-400 to-blue-500"
+    },
+    "各类中国古籍大全": {
+      "icon": "script",
+      "grad": "from-cyan-400 to-blue-500"
+    },
+    "中国各省民间故事收集大全": {
+      "icon": "bookshelf3",
+      "grad": "from-emerald-400 to-teal-500"
+    },
+    "历朝历代野史秘史合集": {
+      "icon": "bookshelf3",
+      "grad": "from-emerald-400 to-teal-500"
+    },
+    "黑神话悟空影神图原画": {
+      "icon": "bookshelf3",
+      "grad": "from-emerald-400 to-teal-500"
+    },
+    "国内旅游攻略大全": {
+      "icon": "bookshelf3",
+      "grad": "from-emerald-400 to-teal-500"
+    },
+    "全国研学手册": {
+      "icon": "bookshelf3",
+      "grad": "from-emerald-400 to-teal-500"
+    },
+    "自驾进藏全线路高清图": {
+      "icon": "bookshelf3",
+      "grad": "from-emerald-400 to-teal-500"
+    },
+    "超中国高清3D地图": {
+      "icon": "bookshelf3",
+      "grad": "from-emerald-400 to-teal-500"
+    },
+    "蔡澜作品合集": {
+      "icon": "bookshelf3",
+      "grad": "from-emerald-400 to-teal-500"
+    },
+    "李笑来作品集": {
+      "icon": "bookshelf3",
+      "grad": "from-emerald-400 to-teal-500"
+    },
+    "乐高搭建图纸": {
+      "icon": "bookshelf3",
+      "grad": "from-emerald-400 to-teal-500"
+    },
+    "线描花鸟工笔底稿": {
+      "icon": "bookshelf3",
+      "grad": "from-emerald-400 to-teal-500"
+    },
+    "航空母舰设计图纸": {
+      "icon": "bookshelf3",
+      "grad": "from-emerald-400 to-teal-500"
+    },
+    "美国F15轰炸机和导弹图纸": {
+      "icon": "bookshelf3",
+      "grad": "from-emerald-400 to-teal-500"
+    }
+  },
+  "data": {
+    "count": 297,
+    "categories": [
+      {
+        "name": "职业证考",
+        "icon": "🎓",
+        "count": 6,
+        "subs": [
+          {
+            "name": "职业证考",
+            "items": [
+              {
+                "name": "公务员考试",
+                "desc": "超全公考资源包",
+                "cat": "certifications",
+                "url": ""
+              },
+              {
+                "name": "银行从业资格",
+                "desc": "银行从业资格考试资料合集",
+                "cat": "certifications",
+                "url": ""
+              },
+              {
+                "name": "中级经济师",
+                "desc": "中级经济师考试课程",
+                "cat": "certifications",
+                "url": ""
+              },
+              {
+                "name": "工程造价师",
+                "desc": "工程造价师证备考材料",
+                "cat": "certifications",
+                "url": ""
+              },
+              {
+                "name": "监理工程师",
+                "desc": "监理工程师考试课程",
+                "cat": "certifications",
+                "url": ""
+              },
+              {
+                "name": "教资面试",
+                "desc": "教资面试全过程攻略",
+                "cat": "certifications",
+                "url": ""
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "职业培训",
+        "icon": "💼",
+        "count": 69,
+        "subs": [
+          {
+            "name": "职场情商",
+            "items": [
+              {
+                "name": "小白职场沟通训练课",
+                "desc": "基础职场沟通技巧入门",
+                "cat": "communication-skills",
+                "url": ""
+              },
+              {
+                "name": "互联网大厂工作法",
+                "desc": "职场新人必学职业技能",
+                "cat": "communication-skills",
+                "url": ""
+              },
+              {
+                "name": "程序员职场情商课",
+                "desc": "专为程序员打造的职场沟通课",
+                "cat": "communication-skills",
+                "url": ""
+              },
+              {
+                "name": "职场人性沟通术",
+                "desc": "让你不怕在职场说错话",
+                "cat": "communication-skills",
+                "url": ""
+              },
+              {
+                "name": "高情商沟通技巧课",
+                "desc": "360度高情商沟通技巧视频",
+                "cat": "communication-skills",
+                "url": ""
+              },
+              {
+                "name": "中国职场潜规则36讲",
+                "desc": "36个职场处世法则",
+                "cat": "communication-skills",
+                "url": ""
+              },
+              {
+                "name": "职场极简管理课",
+                "desc": "教你带好团队当好领导",
+                "cat": "communication-skills",
+                "url": ""
+              },
+              {
+                "name": "精准表达30讲",
+                "desc": "能成事儿的表达课程",
+                "cat": "communication-skills",
+                "url": ""
+              },
+              {
+                "name": "29堂即兴表达课",
+                "desc": "让你敢说能说会说搞定人际",
+                "cat": "communication-skills",
+                "url": ""
+              },
+              {
+                "name": "个人情商提升课",
+                "desc": "32个高情商公式建立个人优势",
+                "cat": "communication-skills",
+                "url": ""
+              },
+              {
+                "name": "公众表达课",
+                "desc": "不敢当众说话看看这个",
+                "cat": "communication-skills",
+                "url": ""
+              },
+              {
+                "name": "35天超级说服力",
+                "desc": "黄执中教你如何培养说服力",
+                "cat": "communication-skills",
+                "url": ""
+              },
+              {
+                "name": "职场酒局饭桌技巧",
+                "desc": "带你搞懂职场酒局人情世故",
+                "cat": "communication-skills",
+                "url": ""
+              },
+              {
+                "name": "餐桌社交全攻略",
+                "desc": "教你会说话会办事办成事",
+                "cat": "communication-skills",
+                "url": ""
+              },
+              {
+                "name": "酒桌交际秘籍",
+                "desc": "营销人酒桌交际宝典",
+                "cat": "communication-skills",
+                "url": ""
+              },
+              {
+                "name": "体制单位阳谋",
+                "desc": "讲透体制内单位门道251节",
+                "cat": "communication-skills",
+                "url": ""
+              },
+              {
+                "name": "体制内生存教科书",
+                "desc": "破解单位潜规则实战指南集",
+                "cat": "communication-skills",
+                "url": ""
+              },
+              {
+                "name": "体制内生存与晋升之道",
+                "desc": "从零教你混好体制职场",
+                "cat": "communication-skills",
+                "url": ""
+              },
+              {
+                "name": "怎样对付难相处的人",
+                "desc": "教你拿捏难相处的职场同事",
+                "cat": "communication-skills",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "name": "设计技能",
+            "items": [
+              {
+                "name": "Photoshop教程",
+                "desc": "PS教程萌新系统入门课",
+                "cat": "design-skills",
+                "url": ""
+              },
+              {
+                "name": "剪映高级课程",
+                "desc": "剪映从入门到精通",
+                "cat": "design-skills",
+                "url": ""
+              },
+              {
+                "name": "AI+短视频剪辑教程",
+                "desc": "AI视频剪辑实操课0基础到精通",
+                "cat": "design-skills",
+                "url": ""
+              },
+              {
+                "name": "剪辑特效就业实操",
+                "desc": "剪辑特效1对1就业营实操",
+                "cat": "design-skills",
+                "url": ""
+              },
+              {
+                "name": "短视频切片剪辑",
+                "desc": "短视频切片剪辑实战指南",
+                "cat": "design-skills",
+                "url": ""
+              },
+              {
+                "name": "企业宣传片拍摄课程",
+                "desc": "教你拍出高质量企业宣传片",
+                "cat": "design-skills",
+                "url": ""
+              },
+              {
+                "name": "音效剪辑思维课",
+                "desc": "音效剪辑后期剪辑师必备",
+                "cat": "design-skills",
+                "url": ""
+              },
+              {
+                "name": "UI设计师入门指南",
+                "desc": "UI设计师入门指南全套课程",
+                "cat": "design-skills",
+                "url": ""
+              },
+              {
+                "name": "UI设计入门到进阶",
+                "desc": "从入门到进阶UI设计全能实战",
+                "cat": "design-skills",
+                "url": ""
+              },
+              {
+                "name": "3DMAX室内设计教学",
+                "desc": "3DMAX室内设计行业实战课",
+                "cat": "design-skills",
+                "url": ""
+              },
+              {
+                "name": "室内空间设计实战",
+                "desc": "室内空间设计手法运用底层逻辑",
+                "cat": "design-skills",
+                "url": ""
+              },
+              {
+                "name": "电商视觉营销策划",
+                "desc": "电商视觉营销策划系统课",
+                "cat": "design-skills",
+                "url": ""
+              },
+              {
+                "name": "CAD入门到精通",
+                "desc": "15天进阶CAD高手126节课",
+                "cat": "design-skills",
+                "url": ""
+              },
+              {
+                "name": "Blender快速入门",
+                "desc": "Blender快速入门全套视频",
+                "cat": "design-skills",
+                "url": ""
+              },
+              {
+                "name": "Zbrush造型教程",
+                "desc": "Zbrush造型入门到精通系列",
+                "cat": "design-skills",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "name": "跨境贸易",
+            "items": [
+              {
+                "name": "外贸课程大合集",
+                "desc": "新手到外贸精英全流程",
+                "cat": "global-trading-skills",
+                "url": ""
+              },
+              {
+                "name": "外贸营销实操",
+                "desc": "新外贸形势下的营销实操精品课",
+                "cat": "global-trading-skills",
+                "url": ""
+              },
+              {
+                "name": "外贸出口退税实操",
+                "desc": "外贸出口退税全程教学",
+                "cat": "global-trading-skills",
+                "url": ""
+              },
+              {
+                "name": "AI+外贸应用实战",
+                "desc": "AI在外贸场景的高效应用课程",
+                "cat": "global-trading-skills",
+                "url": ""
+              },
+              {
+                "name": "外贸客户精准开发",
+                "desc": "外贸精准开发客户N种技巧",
+                "cat": "global-trading-skills",
+                "url": ""
+              },
+              {
+                "name": "开发客户商务谈单实战",
+                "desc": "外贸获客成交教学",
+                "cat": "global-trading-skills",
+                "url": ""
+              },
+              {
+                "name": "独立站EDM邮件营销",
+                "desc": "独立站邮件营销全攻略",
+                "cat": "global-trading-skills",
+                "url": ""
+              },
+              {
+                "name": "Snovio初阶课程",
+                "desc": "外贸客户开发教程实战",
+                "cat": "global-trading-skills",
+                "url": ""
+              },
+              {
+                "name": "亚马逊广告高阶课",
+                "desc": "教你成为亚马逊广告实战高手",
+                "cat": "global-trading-skills",
+                "url": ""
+              },
+              {
+                "name": "谷歌广告投放课",
+                "desc": "谷歌广告从零到精通",
+                "cat": "global-trading-skills",
+                "url": ""
+              },
+              {
+                "name": "阿里国际站运营课",
+                "desc": "阿里国际站运营全攻略",
+                "cat": "global-trading-skills",
+                "url": ""
+              },
+              {
+                "name": "速卖通运营全流程",
+                "desc": "从零教你做速卖通运营",
+                "cat": "global-trading-skills",
+                "url": ""
+              },
+              {
+                "name": "亚马逊运营教学",
+                "desc": "亚马逊最新规则解密及出单技巧",
+                "cat": "global-trading-skills",
+                "url": ""
+              },
+              {
+                "name": "Ozon跨境电商运营",
+                "desc": "Ozon运营全套学习课",
+                "cat": "global-trading-skills",
+                "url": ""
+              },
+              {
+                "name": "WordPress独立站运营",
+                "desc": "WP外贸独立站建站全流程",
+                "cat": "global-trading-skills",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "name": "运营增长",
+            "items": [
+              {
+                "name": "互联网运营新手课",
+                "desc": "全方位带你了解互联网运营",
+                "cat": "operations-growth",
+                "url": ""
+              },
+              {
+                "name": "裂变营销设计教学",
+                "desc": "裂变营销快速解决企业获客难题",
+                "cat": "operations-growth",
+                "url": ""
+              },
+              {
+                "name": "实体商家精准获客",
+                "desc": "实体商家线上获客实战",
+                "cat": "operations-growth",
+                "url": ""
+              },
+              {
+                "name": "品牌独立站推广",
+                "desc": "品牌独立站推广策略与教学",
+                "cat": "operations-growth",
+                "url": ""
+              },
+              {
+                "name": "微信群私域运营",
+                "desc": "微信群私域营销全攻略",
+                "cat": "operations-growth",
+                "url": ""
+              },
+              {
+                "name": "团购直播话术教程",
+                "desc": "直播间话术整理干货合集",
+                "cat": "operations-growth",
+                "url": ""
+              },
+              {
+                "name": "AI文案写作",
+                "desc": "AI文案写作实战演练",
+                "cat": "operations-growth",
+                "url": ""
+              },
+              {
+                "name": "小红书电商运营",
+                "desc": "小红书电商运营从入门到精通",
+                "cat": "operations-growth",
+                "url": ""
+              },
+              {
+                "name": "小红书私域获客",
+                "desc": "小红书私域获客系统训练营干货",
+                "cat": "operations-growth",
+                "url": ""
+              },
+              {
+                "name": "小红书引流矩阵",
+                "desc": "小红书引流矩阵建设指南",
+                "cat": "operations-growth",
+                "url": ""
+              },
+              {
+                "name": "小马宋营销实践课",
+                "desc": "名师带你提升营销技能",
+                "cat": "operations-growth",
+                "url": ""
+              },
+              {
+                "name": "抖音电商客服培训",
+                "desc": "0基础小白客服进阶教程",
+                "cat": "operations-growth",
+                "url": ""
+              },
+              {
+                "name": "商业分析全攻略",
+                "desc": "用数据分析方法解决商业问题",
+                "cat": "operations-growth",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "name": "文档技能",
+            "items": [
+              {
+                "name": "Excel入门到进阶",
+                "desc": "36节课Excel小白变高手",
+                "cat": "documentation-skills",
+                "url": ""
+              },
+              {
+                "name": "PowerPoint基础教学",
+                "desc": "PPT入门基础教学视频",
+                "cat": "documentation-skills",
+                "url": ""
+              },
+              {
+                "name": "AI+PPT实战攻略",
+                "desc": "教你用AI制作出色PPT",
+                "cat": "documentation-skills",
+                "url": ""
+              },
+              {
+                "name": "Word基础教学",
+                "desc": "Word入门基础用法教学",
+                "cat": "documentation-skills",
+                "url": ""
+              },
+              {
+                "name": "总结汇报型PPT专项课",
+                "desc": "PPT总结汇报技巧全掌握",
+                "cat": "documentation-skills",
+                "url": ""
+              },
+              {
+                "name": "思维导图掌握与学习",
+                "desc": "3小时带你变身思维导图达人",
+                "cat": "documentation-skills",
+                "url": ""
+              },
+              {
+                "name": "Notion上手到精通",
+                "desc": "Notion入门+搭建实战演练",
+                "cat": "documentation-skills",
+                "url": ""
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "职场工具",
+        "icon": "🧰",
+        "count": 42,
+        "subs": [
+          {
+            "name": "运营管理",
+            "items": [
+              {
+                "name": "200套专业财务表格",
+                "desc": "覆盖企业财务各个方面",
+                "cat": "operations-management",
+                "url": ""
+              },
+              {
+                "name": "2100个Excel表格模板",
+                "desc": "财务/生产/行政各类表格",
+                "cat": "operations-management",
+                "url": ""
+              },
+              {
+                "name": "Excel函数宝典",
+                "desc": "自动化表格模版大合集",
+                "cat": "operations-management",
+                "url": ""
+              },
+              {
+                "name": "2900+企业日常管理表",
+                "desc": "企业管理全方位表格模版",
+                "cat": "operations-management",
+                "url": ""
+              },
+              {
+                "name": "双十一活动运营表格",
+                "desc": "电商运营干货表格模版",
+                "cat": "operations-management",
+                "url": ""
+              },
+              {
+                "name": "电商会计对账模板",
+                "desc": "电商行业财务模版合集",
+                "cat": "operations-management",
+                "url": ""
+              },
+              {
+                "name": "个人效率提升模版",
+                "desc": "450套个人工作管理表格",
+                "cat": "operations-management",
+                "url": ""
+              },
+              {
+                "name": "300+套分类电子手账笔记",
+                "desc": "多功能手账笔记模版",
+                "cat": "operations-management",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "name": "汇报演示",
+            "items": [
+              {
+                "name": "20000+PPT付费模板",
+                "desc": "2万个高质量PPT模版合集",
+                "cat": "presentation",
+                "url": ""
+              },
+              {
+                "name": "PPT模板500套",
+                "desc": "科技/商务风模版合集",
+                "cat": "presentation",
+                "url": ""
+              },
+              {
+                "name": "48套情人节PPT",
+                "desc": "情人节主题模版合集",
+                "cat": "presentation",
+                "url": ""
+              },
+              {
+                "name": "剪辑素材资源",
+                "desc": "各类高清视频剪辑素材",
+                "cat": "presentation",
+                "url": ""
+              },
+              {
+                "name": "60款国潮古风背景",
+                "desc": "国风视频背景素材年会适用",
+                "cat": "presentation",
+                "url": ""
+              },
+              {
+                "name": "妇女节宣传海报PSD",
+                "desc": "妇女节主题宣传图源文件",
+                "cat": "presentation",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "name": "行政管理",
+            "items": [
+              {
+                "name": "各类国企通用公文模板",
+                "desc": "标准国企通用公文模版全集",
+                "cat": "administration",
+                "url": ""
+              },
+              {
+                "name": "各类合同合集",
+                "desc": "全行业合同模版大全",
+                "cat": "administration",
+                "url": ""
+              },
+              {
+                "name": "岗位面试题库合集",
+                "desc": "各岗位面试题库大全",
+                "cat": "administration",
+                "url": ""
+              },
+              {
+                "name": "HR必备表格工具包",
+                "desc": "500+份人力工作模版文件",
+                "cat": "administration",
+                "url": ""
+              },
+              {
+                "name": "最全年终工作神器",
+                "desc": "年终奖/考核/调薪/评优方案集",
+                "cat": "administration",
+                "url": ""
+              },
+              {
+                "name": "创意年会策划全套方案",
+                "desc": "年会全流程策划方案模板",
+                "cat": "administration",
+                "url": ""
+              },
+              {
+                "name": "500套婚礼策划资料",
+                "desc": "婚庆策划全流程方案参考",
+                "cat": "administration",
+                "url": ""
+              },
+              {
+                "name": "证件照素材合集",
+                "desc": "超全证件照素材资源",
+                "cat": "administration",
+                "url": ""
+              },
+              {
+                "name": "140款精美荣誉证书",
+                "desc": "颁奖年会用各种荣誉证书素材",
+                "cat": "administration",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "name": "行业资料",
+            "items": [
+              {
+                "name": "大厂员工手册",
+                "desc": "国外大厂员工手册学习",
+                "cat": "industry-resources",
+                "url": ""
+              },
+              {
+                "name": "各行各业运营知识地图",
+                "desc": "300+行业运营流程知识整理",
+                "cat": "industry-resources",
+                "url": ""
+              },
+              {
+                "name": "思维导图模板合集",
+                "desc": "331个高质量Xmind模板",
+                "cat": "industry-resources",
+                "url": ""
+              },
+              {
+                "name": "远程工作手册",
+                "desc": "远程工作流程技巧学习",
+                "cat": "industry-resources",
+                "url": ""
+              },
+              {
+                "name": "小红书运营总监工作模型",
+                "desc": "小红书高管亲传爆款秘籍",
+                "cat": "industry-resources",
+                "url": ""
+              },
+              {
+                "name": "老乡鸡菜品溯源报告",
+                "desc": "学习大厂供应链知识",
+                "cat": "industry-resources",
+                "url": ""
+              },
+              {
+                "name": "游戏传播方案参考",
+                "desc": "一些较早的游戏营销案例合集",
+                "cat": "industry-resources",
+                "url": ""
+              },
+              {
+                "name": "重点行业报告合集",
+                "desc": "历年重点行业报告汇总",
+                "cat": "industry-resources",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "name": "职场神器",
+            "items": [
+              {
+                "name": "COZE扣子工作流",
+                "desc": "100+COZE工作流合集",
+                "cat": "work-hacker-tools",
+                "url": ""
+              },
+              {
+                "name": "AI证照生成器",
+                "desc": "AI生成高质量证件照省时省心",
+                "cat": "work-hacker-tools",
+                "url": ""
+              },
+              {
+                "name": "EasySpider",
+                "desc": "点点鼠标就能完成数据抓取",
+                "cat": "work-hacker-tools",
+                "url": ""
+              },
+              {
+                "name": "XHS-Spider",
+                "desc": "小红书帖子数据抓取工具",
+                "cat": "work-hacker-tools",
+                "url": ""
+              },
+              {
+                "name": "飞搜侠",
+                "desc": "一键检索全网公开飞书文档",
+                "cat": "work-hacker-tools",
+                "url": ""
+              },
+              {
+                "name": "MapLead Scraper",
+                "desc": "外贸神器谷歌地图信息抓取",
+                "cat": "work-hacker-tools",
+                "url": ""
+              },
+              {
+                "name": "GeekGeekRun",
+                "desc": "Boss直聘自动化求职神器",
+                "cat": "work-hacker-tools",
+                "url": ""
+              },
+              {
+                "name": "Umi-OCR",
+                "desc": "离线批量文字识别工具",
+                "cat": "work-hacker-tools",
+                "url": ""
+              },
+              {
+                "name": "微信对话生成器",
+                "desc": "营销广告图制作神器",
+                "cat": "work-hacker-tools",
+                "url": ""
+              },
+              {
+                "name": "AI抠图工具",
+                "desc": "本地离线使用AI抠图工具",
+                "cat": "work-hacker-tools",
+                "url": ""
+              },
+              {
+                "name": "手写模拟器",
+                "desc": "自动生成手写稿应对SB检查",
+                "cat": "work-hacker-tools",
+                "url": ""
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "A I 奇技",
+        "icon": "🤖",
+        "count": 18,
+        "subs": [
+          {
+            "name": "A I 奇技",
+            "items": [
+              {
+                "name": "AI数字人制作",
+                "desc": "零基础AI数字人制作教程",
+                "cat": "community",
+                "url": ""
+              },
+              {
+                "name": "AI电影制作教学",
+                "desc": "AI电影制作实操教学",
+                "cat": "community",
+                "url": ""
+              },
+              {
+                "name": "AI影视解说",
+                "desc": "教你用AI量产影视解说文案",
+                "cat": "community",
+                "url": ""
+              },
+              {
+                "name": "AI复活照片",
+                "desc": "修复老照片+秒变视频",
+                "cat": "community",
+                "url": ""
+              },
+              {
+                "name": "AI虚拟模特电商图",
+                "desc": "AI模特电商图量产教学",
+                "cat": "community",
+                "url": ""
+              },
+              {
+                "name": "AI绘画课程",
+                "desc": "COMFYUI+PS工作流课程",
+                "cat": "community",
+                "url": ""
+              },
+              {
+                "name": "零基础AI编程",
+                "desc": "零基础编程+开发变现产品",
+                "cat": "community",
+                "url": ""
+              },
+              {
+                "name": "ASMR切水果视频",
+                "desc": "教你制作网红切水果ASMR视频",
+                "cat": "community",
+                "url": ""
+              },
+              {
+                "name": "AI小红书图文带货",
+                "desc": "AI批量生产图文带货商品",
+                "cat": "community",
+                "url": ""
+              },
+              {
+                "name": "AI图文带货实战",
+                "desc": "AI电商图文带货攻略",
+                "cat": "community",
+                "url": ""
+              },
+              {
+                "name": "AI写作全攻略",
+                "desc": "教你用AI量产爆文",
+                "cat": "community",
+                "url": ""
+              },
+              {
+                "name": "AI写作全链路",
+                "desc": "AI+飞书多维表格量产爆款文案",
+                "cat": "community",
+                "url": ""
+              },
+              {
+                "name": "Coze工作流教学",
+                "desc": "COZE工作流从零讲解教学",
+                "cat": "community",
+                "url": ""
+              },
+              {
+                "name": "ComfyUI系统课",
+                "desc": "ComfyUI系统教学课程",
+                "cat": "community",
+                "url": ""
+              },
+              {
+                "name": "AI全域变现实战",
+                "desc": "教你用AI实现各种副业变现",
+                "cat": "community",
+                "url": ""
+              },
+              {
+                "name": "AI自媒体变现实操",
+                "desc": "AI+自媒体变现思路教学",
+                "cat": "community",
+                "url": ""
+              },
+              {
+                "name": "高质量AI指令合集",
+                "desc": "高质量Ai指令+教程合集",
+                "cat": "community",
+                "url": ""
+              },
+              {
+                "name": "Deepseek入门到精通",
+                "desc": "清华大学出品Deepseek课堂",
+                "cat": "community",
+                "url": ""
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "副业教学",
+        "icon": "💰",
+        "count": 38,
+        "subs": [
+          {
+            "name": "实体副业",
+            "items": [
+              {
+                "name": "早餐摆摊开店创业教程",
+                "desc": "各类包点粥粉面食早点教学",
+                "cat": "physical-side-hustle",
+                "url": ""
+              },
+              {
+                "name": "烧烤店经营全套资料大合集",
+                "desc": "从开店备料到烧烤技法全程讲解",
+                "cat": "physical-side-hustle",
+                "url": ""
+              },
+              {
+                "name": "原味牛杂摆摊开店攻略",
+                "desc": "教你如何从零开始开间牛杂档",
+                "cat": "physical-side-hustle",
+                "url": ""
+              },
+              {
+                "name": "餐饮连锁店选址攻略",
+                "desc": "教你科学选址少走弯路",
+                "cat": "physical-side-hustle",
+                "url": ""
+              },
+              {
+                "name": "外卖认知颠覆课",
+                "desc": "教你如何打造外卖爆单餐饮店",
+                "cat": "physical-side-hustle",
+                "url": ""
+              },
+              {
+                "name": "小餐饮小吃行业创业培训",
+                "desc": "手把手教学如何开展小餐饮生意",
+                "cat": "physical-side-hustle",
+                "url": ""
+              },
+              {
+                "name": "抖音同城引流进阶",
+                "desc": "教你用线上流量为线下赋能",
+                "cat": "physical-side-hustle",
+                "url": ""
+              },
+              {
+                "name": "门店合伙经营模式教学",
+                "desc": "全合伙新模式从超级单店到连锁",
+                "cat": "physical-side-hustle",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "name": "电商副业",
+            "items": [
+              {
+                "name": "从零开始做外贸教程",
+                "desc": "保姆级小白学跨境外贸教程",
+                "cat": "ecommerce-side-hustle",
+                "url": ""
+              },
+              {
+                "name": "超详细小白跨境外贸教程",
+                "desc": "从小白到精通手把手教你做跨境",
+                "cat": "ecommerce-side-hustle",
+                "url": ""
+              },
+              {
+                "name": "一人出海实战课",
+                "desc": "单人跨境贸易基础教学",
+                "cat": "ecommerce-side-hustle",
+                "url": ""
+              },
+              {
+                "name": "从零开始做手机配件外贸",
+                "desc": "手机配件行业出海保姆课程",
+                "cat": "ecommerce-side-hustle",
+                "url": ""
+              },
+              {
+                "name": "电商运营小白课",
+                "desc": "手把手教你如何做一个电商店",
+                "cat": "ecommerce-side-hustle",
+                "url": ""
+              },
+              {
+                "name": "Shopee基础运营实操",
+                "desc": "Shopee开店零基础教学",
+                "cat": "ecommerce-side-hustle",
+                "url": ""
+              },
+              {
+                "name": "TikTok跨境电商运营",
+                "desc": "教你从零开始做TK电商",
+                "cat": "ecommerce-side-hustle",
+                "url": ""
+              },
+              {
+                "name": "TikTok跨境电商实战",
+                "desc": "手把手教你低成本启动海外市场",
+                "cat": "ecommerce-side-hustle",
+                "url": ""
+              },
+              {
+                "name": "小红书虚拟电商课",
+                "desc": "小红书电商基础教学讲解",
+                "cat": "ecommerce-side-hustle",
+                "url": ""
+              },
+              {
+                "name": "小红书电商笔记带货课",
+                "desc": "小红书电商带货技巧全解析",
+                "cat": "ecommerce-side-hustle",
+                "url": ""
+              },
+              {
+                "name": "淘宝开店0基础全套课程",
+                "desc": "淘宝开店从零开始完整教学",
+                "cat": "ecommerce-side-hustle",
+                "url": ""
+              },
+              {
+                "name": "虚拟资源变现实战",
+                "desc": "教你如何利用虚拟资源稳定变现",
+                "cat": "ecommerce-side-hustle",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "name": "自媒变现",
+            "items": [
+              {
+                "name": "读书类社媒号运营",
+                "desc": "0基础入门读书账号运营课程",
+                "cat": "social-media-monetization",
+                "url": ""
+              },
+              {
+                "name": "玄学赛道社媒运营",
+                "desc": "教你快速跨入暴利命理行业",
+                "cat": "social-media-monetization",
+                "url": ""
+              },
+              {
+                "name": "国学赛道社媒变现",
+                "desc": "国学赛道从0到1实战教程",
+                "cat": "social-media-monetization",
+                "url": ""
+              },
+              {
+                "name": "教育招生短视频实战",
+                "desc": "利用短视频实现校区变现",
+                "cat": "social-media-monetization",
+                "url": ""
+              },
+              {
+                "name": "萌宠类短视频运营",
+                "desc": "萌宠好物带货基础到进阶",
+                "cat": "social-media-monetization",
+                "url": ""
+              },
+              {
+                "name": "情Q用品电商带货",
+                "desc": "情Q用品电商直播带货教学",
+                "cat": "social-media-monetization",
+                "url": ""
+              },
+              {
+                "name": "摄影师IP运营",
+                "desc": "教你如何运营摄影师社媒+变现",
+                "cat": "social-media-monetization",
+                "url": ""
+              },
+              {
+                "name": "小红书手工饰品带货",
+                "desc": "小红书手工饰品带货变现课程",
+                "cat": "social-media-monetization",
+                "url": ""
+              },
+              {
+                "name": "网络课程制作与分销",
+                "desc": "手把手保姆级实操教你录课卖课",
+                "cat": "social-media-monetization",
+                "url": ""
+              },
+              {
+                "name": "支付宝短视频变现",
+                "desc": "支付宝短视频快速起号变现",
+                "cat": "social-media-monetization",
+                "url": ""
+              },
+              {
+                "name": "网文小说通关课",
+                "desc": "教你写网文获得平台签约",
+                "cat": "social-media-monetization",
+                "url": ""
+              },
+              {
+                "name": "零基础写作变现",
+                "desc": "手把手教你零基础写作赚钱",
+                "cat": "social-media-monetization",
+                "url": ""
+              },
+              {
+                "name": "知识付费创业教程",
+                "desc": "知识付费赛道创业全程教学",
+                "cat": "social-media-monetization",
+                "url": ""
+              },
+              {
+                "name": "小红书商单谈判技巧",
+                "desc": "博主必备商单谈判技能教学",
+                "cat": "social-media-monetization",
+                "url": ""
+              },
+              {
+                "name": "觉醒之旅文案模型",
+                "desc": "教你用小故事制造大爆文",
+                "cat": "social-media-monetization",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "name": "财商提升",
+            "items": [
+              {
+                "name": "全国进货渠道大全",
+                "desc": "各类货品进货厂家渠道整理",
+                "cat": "financial-literacy",
+                "url": ""
+              },
+              {
+                "name": "人生亏钱指南",
+                "desc": "亏钱踩坑案例合集值得学习反省",
+                "cat": "financial-literacy",
+                "url": ""
+              },
+              {
+                "name": "生财有术知识星球整理",
+                "desc": "生财有术社群副业知识整理",
+                "cat": "financial-literacy",
+                "url": ""
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "升学教辅",
+        "icon": "📚",
+        "count": 13,
+        "subs": [
+          {
+            "name": "小学教育",
+            "items": [
+              {
+                "name": "小学全科笔记",
+                "desc": "小学全科全年级资料大全",
+                "cat": "elementary-education",
+                "url": ""
+              },
+              {
+                "name": "小学绘本课堂全套",
+                "desc": "小学绘本课堂练习册全套",
+                "cat": "elementary-education",
+                "url": ""
+              },
+              {
+                "name": "全年级古诗动画",
+                "desc": "1-9年级古诗动画合集",
+                "cat": "elementary-education",
+                "url": ""
+              },
+              {
+                "name": "小学家长AI必修",
+                "desc": "小学家长的AI教育必修课",
+                "cat": "elementary-education",
+                "url": ""
+              },
+              {
+                "name": "自然拼读音标课",
+                "desc": "自然拼读音标课全套",
+                "cat": "elementary-education",
+                "url": ""
+              },
+              {
+                "name": "少儿编程课",
+                "desc": "少儿编程课程集合",
+                "cat": "elementary-education",
+                "url": ""
+              },
+              {
+                "name": "少儿围棋课",
+                "desc": "少儿围棋1到6段全套课程",
+                "cat": "elementary-education",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "name": "学前教育",
+            "items": [
+              {
+                "name": "学前教辅资料",
+                "desc": "学前教辅资料超级大汇总",
+                "cat": "preschool-education",
+                "url": ""
+              },
+              {
+                "name": "洪恩幼教资源",
+                "desc": "洪恩幼儿教育资源合集",
+                "cat": "preschool-education",
+                "url": ""
+              },
+              {
+                "name": "儿童绘本集合",
+                "desc": "世界优秀儿童绘本集合",
+                "cat": "preschool-education",
+                "url": ""
+              },
+              {
+                "name": "英语启蒙影视",
+                "desc": "1000+英语启蒙影视资源",
+                "cat": "preschool-education",
+                "url": ""
+              },
+              {
+                "name": "儿童科普动画",
+                "desc": "儿童科普动画讲透人体",
+                "cat": "preschool-education",
+                "url": ""
+              },
+              {
+                "name": "英文西游记动画",
+                "desc": "西游记英文版动画全集",
+                "cat": "preschool-education",
+                "url": ""
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "兴趣教学",
+        "icon": "🎨",
+        "count": 63,
+        "subs": [
+          {
+            "name": "美术摄影",
+            "items": [
+              {
+                "name": "旅拍Vlog拍摄教学",
+                "desc": "从零开始的旅拍Vlog指南",
+                "cat": "artistic-skills",
+                "url": ""
+              },
+              {
+                "name": "风光摄影教学",
+                "desc": "风光摄影全能实战教程",
+                "cat": "artistic-skills",
+                "url": ""
+              },
+              {
+                "name": "美女摆姿拍照教程",
+                "desc": "零基础学美女摆姿拍照摄影",
+                "cat": "artistic-skills",
+                "url": ""
+              },
+              {
+                "name": "人像精修调色摄影",
+                "desc": "人像审美精修调色摄影学习课程",
+                "cat": "artistic-skills",
+                "url": ""
+              },
+              {
+                "name": "美食视频手机拍摄",
+                "desc": "教你用手机拍出高质量美食视频",
+                "cat": "artistic-skills",
+                "url": ""
+              },
+              {
+                "name": "汽车摄影教学",
+                "desc": "新手从0基础玩转汽车摄影",
+                "cat": "artistic-skills",
+                "url": ""
+              },
+              {
+                "name": "手机摄影技术流",
+                "desc": "教你用手机拍摄高品质短视频",
+                "cat": "artistic-skills",
+                "url": ""
+              },
+              {
+                "name": "影视飓风手机摄影课",
+                "desc": "8节课用iPhone拍出电影感",
+                "cat": "artistic-skills",
+                "url": ""
+              },
+              {
+                "name": "丝滑运镜拍摄技巧",
+                "desc": "丝滑运镜剪辑理论实战课",
+                "cat": "artistic-skills",
+                "url": ""
+              },
+              {
+                "name": "Snapseed手机修图教学",
+                "desc": "从入门到精通手机修图高手速成",
+                "cat": "artistic-skills",
+                "url": ""
+              },
+              {
+                "name": "自由摄影师实用课",
+                "desc": "从摄影技巧到个人运营全程教学",
+                "cat": "artistic-skills",
+                "url": ""
+              },
+              {
+                "name": "剪映入门教学",
+                "desc": "剪辑调色特效从新手到高手",
+                "cat": "artistic-skills",
+                "url": ""
+              },
+              {
+                "name": "短视频拍摄技巧",
+                "desc": "短视频拍摄技巧教程合集",
+                "cat": "artistic-skills",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "name": "运动体育",
+            "items": [
+              {
+                "name": "网球教程合集",
+                "desc": "超详细网球新手到高手教学合集",
+                "cat": "sports-skills",
+                "url": ""
+              },
+              {
+                "name": "羽毛球教程",
+                "desc": "羽毛球零基础到高手进阶课",
+                "cat": "sports-skills",
+                "url": ""
+              },
+              {
+                "name": "跑步教程合集",
+                "desc": "跑步新手到大神全程教学",
+                "cat": "sports-skills",
+                "url": ""
+              },
+              {
+                "name": "乒乓球教学课",
+                "desc": "乒乓球基础入门教学",
+                "cat": "sports-skills",
+                "url": ""
+              },
+              {
+                "name": "台球教学课程",
+                "desc": "台球1-4级从入门到进阶教学",
+                "cat": "sports-skills",
+                "url": ""
+              },
+              {
+                "name": "篮球教学合集",
+                "desc": "篮球技术进阶及系统训练教程",
+                "cat": "sports-skills",
+                "url": ""
+              },
+              {
+                "name": "足球教学合集",
+                "desc": "300+集教学从足球小白到高手",
+                "cat": "sports-skills",
+                "url": ""
+              },
+              {
+                "name": "游泳教学视频",
+                "desc": "超全各类泳姿教学合集",
+                "cat": "sports-skills",
+                "url": ""
+              },
+              {
+                "name": "网红韩舞教程合集",
+                "desc": "手把手教你跳各种网红舞蹈",
+                "cat": "sports-skills",
+                "url": ""
+              },
+              {
+                "name": "古典舞教程",
+                "desc": "古典舞入门教学合集",
+                "cat": "sports-skills",
+                "url": ""
+              },
+              {
+                "name": "爵士舞教程",
+                "desc": "爵士舞入门教学合集",
+                "cat": "sports-skills",
+                "url": ""
+              },
+              {
+                "name": "武术教学合集",
+                "desc": "拳击/咏春/太极各类武术教学",
+                "cat": "sports-skills",
+                "url": ""
+              },
+              {
+                "name": "KEEP健身教程",
+                "desc": "KEEP付费精品健身课程合集",
+                "cat": "sports-skills",
+                "url": ""
+              },
+              {
+                "name": "圆肩驼背改善课",
+                "desc": "21天改善圆肩驼背特训营",
+                "cat": "sports-skills",
+                "url": ""
+              },
+              {
+                "name": "健身VIP课程",
+                "desc": "各类付费健身VIP课程大合集",
+                "cat": "sports-skills",
+                "url": ""
+              },
+              {
+                "name": "极简围棋入门课",
+                "desc": "名师带你快速围棋入门",
+                "cat": "sports-skills",
+                "url": ""
+              },
+              {
+                "name": "轮滑基础教学",
+                "desc": "给新手的轮滑入门课",
+                "cat": "sports-skills",
+                "url": ""
+              },
+              {
+                "name": "八段锦教学",
+                "desc": "手把手教你学会打八段锦",
+                "cat": "sports-skills",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "name": "生活技能",
+            "items": [
+              {
+                "name": "专业咖啡师课程",
+                "desc": "从咖啡设备及花式咖啡的制作",
+                "cat": "life-skills",
+                "url": ""
+              },
+              {
+                "name": "茶艺课程",
+                "desc": "入门到中级茶艺茶道师教学",
+                "cat": "life-skills",
+                "url": ""
+              },
+              {
+                "name": "花束花艺教程",
+                "desc": "各类花束插花包装详细教程",
+                "cat": "life-skills",
+                "url": ""
+              },
+              {
+                "name": "养猫训猫教程",
+                "desc": "系统性养猫训猫教学课程",
+                "cat": "life-skills",
+                "url": ""
+              },
+              {
+                "name": "养狗训狗教程",
+                "desc": "系统性养狗训狗教学课程",
+                "cat": "life-skills",
+                "url": ""
+              },
+              {
+                "name": "小吃制作教学",
+                "desc": "各类小吃甜点制作详细教程",
+                "cat": "life-skills",
+                "url": ""
+              },
+              {
+                "name": "居家炒菜教程",
+                "desc": "教你做出各种美味家常菜",
+                "cat": "life-skills",
+                "url": ""
+              },
+              {
+                "name": "超实用家居收纳课",
+                "desc": "专业讲解各类居家收纳方法",
+                "cat": "life-skills",
+                "url": ""
+              },
+              {
+                "name": "情感约会教学合集",
+                "desc": "相亲约会聊天技巧大全",
+                "cat": "life-skills",
+                "url": ""
+              },
+              {
+                "name": "中国手语教程",
+                "desc": "零基础学习中国规范手语",
+                "cat": "life-skills",
+                "url": ""
+              },
+              {
+                "name": "装修避坑指南",
+                "desc": "教你从选材施工到验房全程避坑",
+                "cat": "life-skills",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "name": "美妆穿搭",
+            "items": [
+              {
+                "name": "古妆汉服美妆",
+                "desc": "汉服美妆零基础教学",
+                "cat": "beauty-fashion",
+                "url": ""
+              },
+              {
+                "name": "美甲详细教学",
+                "desc": "从基础到考证美甲详细教学",
+                "cat": "beauty-fashion",
+                "url": ""
+              },
+              {
+                "name": "编发盘发教程",
+                "desc": "各类编发造型超全合集",
+                "cat": "beauty-fashion",
+                "url": ""
+              },
+              {
+                "name": "Cosplay妆造教学",
+                "desc": "Coser妆造全套教学课程",
+                "cat": "beauty-fashion",
+                "url": ""
+              },
+              {
+                "name": "全套化妆教程",
+                "desc": "基础到进阶化妆全套教程",
+                "cat": "beauty-fashion",
+                "url": ""
+              },
+              {
+                "name": "变美化妆大合集",
+                "desc": "超级全的各类化妆教程集",
+                "cat": "beauty-fashion",
+                "url": ""
+              },
+              {
+                "name": "毛戈平美妆课程",
+                "desc": "明星美妆导师教你学化妆",
+                "cat": "beauty-fashion",
+                "url": ""
+              },
+              {
+                "name": "韩国化妆教程",
+                "desc": "80款潮流韩妆教程",
+                "cat": "beauty-fashion",
+                "url": ""
+              },
+              {
+                "name": "日常化妆教程",
+                "desc": "日常简妆化妆技巧教学",
+                "cat": "beauty-fashion",
+                "url": ""
+              },
+              {
+                "name": "女性必备护肤课",
+                "desc": "女性护肤全程教学",
+                "cat": "beauty-fashion",
+                "url": ""
+              },
+              {
+                "name": "女性各场合穿搭",
+                "desc": "女性不同场合穿搭教程合集",
+                "cat": "beauty-fashion",
+                "url": ""
+              },
+              {
+                "name": "男士穿搭形象课",
+                "desc": "拯救直男穿搭实用教程",
+                "cat": "beauty-fashion",
+                "url": ""
+              },
+              {
+                "name": "男生化妆入门",
+                "desc": "男生化妆零基础入门教学",
+                "cat": "beauty-fashion",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "name": "玄学心理",
+            "items": [
+              {
+                "name": "八字命理玄学教程",
+                "desc": "超全各类命理玄学占卜教程",
+                "cat": "Metaphysics-psychology",
+                "url": ""
+              },
+              {
+                "name": "心理学课程",
+                "desc": "从心理学小白到催眠大师全程班",
+                "cat": "Metaphysics-psychology",
+                "url": ""
+              },
+              {
+                "name": "大师算命教程",
+                "desc": "跟着大师学八字算命",
+                "cat": "Metaphysics-psychology",
+                "url": ""
+              },
+              {
+                "name": "米卡·实占塔罗初阶课",
+                "desc": "塔罗牌占卜入门课程",
+                "cat": "Metaphysics-psychology",
+                "url": ""
+              },
+              {
+                "name": "塔罗牌系统学习课",
+                "desc": "从入门到精通塔罗牌学习",
+                "cat": "Metaphysics-psychology",
+                "url": ""
+              },
+              {
+                "name": "易经完全通",
+                "desc": "从易到难大师带你精通易经",
+                "cat": "Metaphysics-psychology",
+                "url": ""
+              },
+              {
+                "name": "零基础学习八字",
+                "desc": "八字命理漫画版极简教学",
+                "cat": "Metaphysics-psychology",
+                "url": ""
+              },
+              {
+                "name": "星座分析教学",
+                "desc": "星座分析解读全程教学",
+                "cat": "Metaphysics-psychology",
+                "url": ""
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "电子书籍",
+        "icon": "📁",
+        "count": 48,
+        "subs": [
+          {
+            "name": "商科社科",
+            "items": [
+              {
+                "name": "34行业电子书大全",
+                "desc": "34种行业分类电子书大全",
+                "cat": "business-and-social-sciences",
+                "url": ""
+              },
+              {
+                "name": "300本商业经典书籍",
+                "desc": "300本商业经典书籍",
+                "cat": "business-and-social-sciences",
+                "url": ""
+              },
+              {
+                "name": "IGCSE经济学教材",
+                "desc": "剑桥IGCSE商学+经济学原版",
+                "cat": "business-and-social-sciences",
+                "url": ""
+              },
+              {
+                "name": "经济学书籍合集",
+                "desc": "经济学书籍合集",
+                "cat": "business-and-social-sciences",
+                "url": ""
+              },
+              {
+                "name": "历年巴菲特股东大会",
+                "desc": "历年巴菲特股东大会+股东信",
+                "cat": "business-and-social-sciences",
+                "url": ""
+              },
+              {
+                "name": "曾仕强最全合集",
+                "desc": "《曾仕强》系列最全合集",
+                "cat": "business-and-social-sciences",
+                "url": ""
+              },
+              {
+                "name": "易中天全套资料",
+                "desc": "易中天书籍作品大全",
+                "cat": "business-and-social-sciences",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "name": "科学技术",
+            "items": [
+              {
+                "name": "500本心理学著作",
+                "desc": "500本心理学方面书籍合集",
+                "cat": "scientific-technology",
+                "url": ""
+              },
+              {
+                "name": "GeekTime出品合集",
+                "desc": "GeekTime出品合集",
+                "cat": "scientific-technology",
+                "url": ""
+              },
+              {
+                "name": "黑客技术学习书籍大合集",
+                "desc": "黑客技术学习书籍大合集",
+                "cat": "scientific-technology",
+                "url": ""
+              },
+              {
+                "name": "编程类电子书英文原版",
+                "desc": "编程类电子书英文原版",
+                "cat": "scientific-technology",
+                "url": ""
+              },
+              {
+                "name": "Paul Graham作品集",
+                "desc": "硅谷技术大佬作品合集",
+                "cat": "scientific-technology",
+                "url": ""
+              },
+              {
+                "name": "不列颠图解科学丛书",
+                "desc": "不列颠图解科学丛书",
+                "cat": "scientific-technology",
+                "url": ""
+              },
+              {
+                "name": "美国国家地理百年书本集",
+                "desc": "美国国家地理1888~2024合集",
+                "cat": "scientific-technology",
+                "url": ""
+              },
+              {
+                "name": "儿童睡前科普故事合集",
+                "desc": "儿童睡前科普故事有声书",
+                "cat": "scientific-technology",
+                "url": ""
+              },
+              {
+                "name": "《史前巨兽大揭秘》",
+                "desc": "儿童古生物知识科普有声书",
+                "cat": "scientific-technology",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "name": "小说传记",
+            "items": [
+              {
+                "name": "100本恐怖惊悚书",
+                "desc": "100本恐怖惊悚书集",
+                "cat": "novels-biographies",
+                "url": ""
+              },
+              {
+                "name": "1000本人物传记",
+                "desc": "1000本人物传记合集",
+                "cat": "novels-biographies",
+                "url": ""
+              },
+              {
+                "name": "推理悬疑书单大合集",
+                "desc": "推理悬疑书单大合集",
+                "cat": "novels-biographies",
+                "url": ""
+              },
+              {
+                "name": "沙丘序曲三部曲",
+                "desc": "沙丘序曲三部曲套装全3册",
+                "cat": "novels-biographies",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "name": "国学古籍",
+            "items": [
+              {
+                "name": "全国各地地方志县志",
+                "desc": "4000+本全国各地地方志县志",
+                "cat": "ancient-chinese-classics",
+                "url": ""
+              },
+              {
+                "name": "日本掠夺自中国的古籍",
+                "desc": "流失日本的中国古籍高清扫描本",
+                "cat": "ancient-chinese-classics",
+                "url": ""
+              },
+              {
+                "name": "道家资料合集",
+                "desc": "522本超稀有珍藏道家资料合集",
+                "cat": "ancient-chinese-classics",
+                "url": ""
+              },
+              {
+                "name": "道家古籍70本",
+                "desc": "道家古籍70本合集",
+                "cat": "ancient-chinese-classics",
+                "url": ""
+              },
+              {
+                "name": "绝版玄学古籍",
+                "desc": "风水/易经/祝由/医术绝版古籍",
+                "cat": "ancient-chinese-classics",
+                "url": ""
+              },
+              {
+                "name": "上千本医学类书籍",
+                "desc": "48G上千本医学类书籍大合集",
+                "cat": "ancient-chinese-classics",
+                "url": ""
+              },
+              {
+                "name": "永乐大典台北藏本",
+                "desc": "永乐大典台北藏本",
+                "cat": "ancient-chinese-classics",
+                "url": ""
+              },
+              {
+                "name": "中华健身养生合集",
+                "desc": "中华健身养生合集",
+                "cat": "ancient-chinese-classics",
+                "url": ""
+              },
+              {
+                "name": "紫微斗数合集",
+                "desc": "紫微斗数各版本全书合集",
+                "cat": "ancient-chinese-classics",
+                "url": ""
+              },
+              {
+                "name": "《金瓶梅》各版本大合集",
+                "desc": "《金瓶梅》各版本大合集",
+                "cat": "ancient-chinese-classics",
+                "url": ""
+              },
+              {
+                "name": "《清朝条约全集》",
+                "desc": "《清朝条约全集》",
+                "cat": "ancient-chinese-classics",
+                "url": ""
+              },
+              {
+                "name": "《圆明园四十景图咏》",
+                "desc": "原画超清24000像素分帧图片",
+                "cat": "ancient-chinese-classics",
+                "url": ""
+              },
+              {
+                "name": "图解经典系列合集",
+                "desc": "图解老庄/易经/术数/奇门遁甲",
+                "cat": "ancient-chinese-classics",
+                "url": ""
+              },
+              {
+                "name": "古代国画名画合集",
+                "desc": "古代国画名画高清图合集",
+                "cat": "ancient-chinese-classics",
+                "url": ""
+              },
+              {
+                "name": "各类中国古籍大全",
+                "desc": "山海经/武术/医书/永乐大典等",
+                "cat": "ancient-chinese-classics",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "name": "闲书杂项",
+            "items": [
+              {
+                "name": "中国各省民间故事收集大全",
+                "desc": "中国各省民间故事收集大全",
+                "cat": "miscellaneous-books",
+                "url": ""
+              },
+              {
+                "name": "历朝历代野史秘史合集",
+                "desc": "历朝历代野史秘史合集",
+                "cat": "miscellaneous-books",
+                "url": ""
+              },
+              {
+                "name": "黑神话悟空影神图原画",
+                "desc": "黑神话悟空影神图角色图鉴原画",
+                "cat": "miscellaneous-books",
+                "url": ""
+              },
+              {
+                "name": "国内旅游攻略大全",
+                "desc": "国内旅游攻略大全",
+                "cat": "miscellaneous-books",
+                "url": ""
+              },
+              {
+                "name": "全国研学手册",
+                "desc": "全国研学手册高清PDF合集",
+                "cat": "miscellaneous-books",
+                "url": ""
+              },
+              {
+                "name": "自驾进藏全线路高清图",
+                "desc": "自驾进藏全线路高清图",
+                "cat": "miscellaneous-books",
+                "url": ""
+              },
+              {
+                "name": "超中国高清3D地图",
+                "desc": "超中国高清3D地图",
+                "cat": "miscellaneous-books",
+                "url": ""
+              },
+              {
+                "name": "蔡澜作品合集",
+                "desc": "蔡澜作品合集",
+                "cat": "miscellaneous-books",
+                "url": ""
+              },
+              {
+                "name": "李笑来作品集",
+                "desc": "李笑来个人作品集",
+                "cat": "miscellaneous-books",
+                "url": ""
+              },
+              {
+                "name": "乐高搭建图纸",
+                "desc": "乐高搭建图纸",
+                "cat": "miscellaneous-books",
+                "url": ""
+              },
+              {
+                "name": "线描花鸟工笔底稿",
+                "desc": "线描花鸟工笔底稿",
+                "cat": "miscellaneous-books",
+                "url": ""
+              },
+              {
+                "name": "航空母舰设计图纸",
+                "desc": "航空母舰设计图纸",
+                "cat": "miscellaneous-books",
+                "url": ""
+              },
+              {
+                "name": "美国F15轰炸机和导弹图纸",
+                "desc": "美国F15轰炸机和导弹图纸",
+                "cat": "miscellaneous-books",
+                "url": ""
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
