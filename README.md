@@ -16,7 +16,7 @@
 
 站点没有后端、没有构建步骤、没有运行时依赖。`index.html` + `app.js` + `style.css` + `catalog.json` 四个文件放进任意静态托管即可上线。
 
-> 仓库内的 `catalog.json` 保留完整分类结构与条目名称，**`url` 字段留空**——空链接会渲染成不可点击的占位卡片（`data-pending`）。填入你自己的链接即可激活。
+> 仓库内的 `catalog.json` 是线上站点的完整数据：8 个一级分类、28 个二级分类、297 条资源，链接原样保留。换成自己的数据只需改这一个文件。
 
 ## 特性
 
@@ -82,7 +82,7 @@ python3 -m http.server 8080
                 "name": "公务员考试",      // 卡片标题
                 "desc": "超全公考资源包",  // 卡片描述（两行截断）
                 "cat": "certifications",  // 埋点用的分类标识
-                "url": ""                 // 留空 = 占位卡片；填 https:// 开头即跳转
+                "url": "https://example.com/xxx"  // 留空则渲染为不可点击的占位卡片
               }
             ]
           }
@@ -99,7 +99,7 @@ python3 -m http.server 8080
 |---|---|
 | `meta[].icon` | 对应 `svg-sprite.svg` 里的 `<symbol id>` |
 | `meta[].grad` | Tailwind 渐变 class，决定图标底色 |
-| `url` | 空字符串渲染为不可点击占位；`http(s)://` 开头才会生成 `<a href>` |
+| `url` | 资源跳转地址；空字符串会降级为不可点击的占位卡片（`data-pending`） |
 | `count` | 仅用于页面角标展示，不参与渲染逻辑 |
 
 ## 添加资源
